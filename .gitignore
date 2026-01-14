@@ -1,0 +1,28 @@
+# -------------------------------
+# Git Ignore File
+# Purpose:
+# This file prevents sensitive and environment-specific files
+# from being pushed to the Git repository.
+# -------------------------------
+
+# Ignore environment variable files (DO NOT COMMIT .env files)
+.env
+.env.*
+
+# Ignore backend environment file
+backend/.env
+
+# Ignore frontend environment file
+frontend/.env
+
+# Ignore dependency folders (can be reinstalled using package.json)
+node_modules/
+
+# Ignore build and cache files
+dist/
+build/
+.cache/
+
+# Ignore OS-specific files
+.DS_Store
+Thumbs.db
